@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Regalo 🎄</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 50px 60px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    button {
+      font-size: 2rem;
+      padding: 20px 50px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(to right, #f9d423, #ff4e50);
+      color: #222;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .message {
+      display: none;
+      font-size: 1.9rem;
+      margin-bottom: 30px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .tickets {
+      display: none;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 30px;
+      flex-wrap: wrap;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .tickets img {
+      width: 220px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .tickets img:hover {
+      transform: scale(1.05);
+    }
+
+    .tickets img.big {
+      width: 300px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <button id="btn" onclick="mostrar()">Ábreme 🎁</button>
+
+    <div id="msg" class="message">
+      De Juan y Carlos para Mayerly y Alex — feliz Navidad, esperamos que lo disfruten 🎄❤️
+    </div>
+
+    <div id="tickets" class="tickets">
+      <img src="ticket1.jpeg" alt="Ticket 1">
+      <img src="ticket2.jpeg" alt="Ticket 2" class="big">
+      <img src="ticket3.jpeg" alt="Ticket 3">
+    </div>
+  </div>
+
+  <script>
+    function mostrar() {
+      document.getElementById("btn").style.display = "none";
+      document.getElementById("msg").style.display = "block";
+      document.getElementById("tickets").style.display = "flex";
+    }
+  </script>
+
+</body>
+</html>
